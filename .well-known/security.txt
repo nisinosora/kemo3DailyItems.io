@@ -1,0 +1,4 @@
+Contact: kmpa.kemo3@gmail.com
+Expires: 2027-12-14T23:59:59.000Z
+Preferred-Languages: ja, en
+Canonical: https://nisinosora.github.io/kemo3DailyItems.io/.well-known/security.txt

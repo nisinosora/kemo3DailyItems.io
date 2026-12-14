@@ -24,7 +24,10 @@
   <link rel="icon" type="image/x-icon" href="./favicon.ico">
   <link rel="stylesheet" href="index.css">
   <script src="https://html2canvas.hertzen.com/dist/html2canvas.js"></script>
-  <script src="./node_modules/jquery/dist/jquery.min.js"></script>
+  <script src="./node_modules/jquery/dist/jquery.min.js" 
+      integrity="sha384-5064A2E5EB80CC4D69E2C2B8D7EC8AB37BED74F722766696E9F6363542136648C83F2315514601FC157803939AF2EBB6"
+      crossorigin="anonymous">
+  </script>
   <script src="./script/localize_list.js"></script>
   <script src="./script/index.js"></script>
   <script src="./script/translation.js"></script>
@@ -40,20 +43,6 @@
   <title lang="ja">【けものフレンズ3】ログボマトメールP</title>
 </head>
 <body>
-  <configuration>
-    <system.webServer>
-      <httpProtocol>
-        <customHeaders>
-          <add name="X-Frame-Options" value="SAMEORIGIN" />
-          <add name="Strict-Transport-Security" value="max-age=31536000; includeSubDomains" />
-          <add name="Content-Security-Policy-Report-Only" value="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'" />
-          <add name="X-Content-Type-Options" value="nosniff" />
-          <add name="Permissions-Policy" value="camera=(), microphone=(), geolocation=()" />
-          <add name="Referrer-Policy" value="strict-origin-when-cross-origin" />
-        </customHeaders>
-      </httpProtocol>
-    </system.webServer>
-  </configuration>
   <header id="header">
     <div id="headerDiscription">
       <p lang="ja">
